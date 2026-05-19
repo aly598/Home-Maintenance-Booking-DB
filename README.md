@@ -16,10 +16,10 @@ This system aims to simplify the process of booking home maintenance and repair 
 ## 🗄️ Database Architecture
 
 ### Entity Relationship Diagram (ERD)
-![ERD Diagram](images/erd.jpeg)
+![ERD Diagram](images/ERD.jpeg)
 
 ### Relational Schema
-![Schema Diagram](images/schema-relations.png)
+![Schema Diagram](images/schema-relations..png)
 
 ### Database Tables & Sample Data
 Below are snapshots demonstrating the implemented database tables, relationships, and populated sample records:
